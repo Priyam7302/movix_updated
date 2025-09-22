@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movix App</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="movix.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo">
+        <img
+          src="movix-logo.png"
+          alt="Movix Logo"
+          style="height: 40px; width: auto; vertical-align: middle"
+        />
+        Movix
+      </div>
+
+      <nav class="nav-links">
+        <a href="#">Movies</a>
+        <a href="#">TV Shows</a>
+        <a href="#"><i class="fas fa-search"></i></a>
+      </nav>
+    </header>
+
+    <div class="container">
+      <div class="section-header">
+        <h2>Trending Movies</h2>
+        <div class="btns toggle-btns">
+          <button id="btn_trMvDay" class="active">Day</button>
+          <button id="btn_trMvWeek">Week</button>
+        </div>
+      </div>
+      <div id="data_trMv" class="movie-carousel"></div>
+
+      <div class="section-header">
+        <h2>Popular Movies</h2>
+        <div class="btns toggle-btns">
+          <button id="btn_popMv" class="active">Movies</button>
+          <button id="btn_popTvSh">TV Shows</button>
+        </div>
+      </div>
+      <div id="data_pop" class="movie-carousel"></div>
+
+      <div class="section-header">
+        <h2>Top Rated</h2>
+        <div class=" btns toggle-btns">
+          <button id="btn_topRateMv" class="active">Movies</button>
+          <button id="btn_topRateSh">TV Shows</button>
+        </div>
+      </div>
+      <div id="data_topRate" class="movie-carousel"></div>
+    </div>
+
+    <script src="movix.js"></script>
+  </body>
+</html>
