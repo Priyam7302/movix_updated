@@ -128,7 +128,7 @@ h2 {
   .nav-links {
     display: none;
     position: absolute;
-    top: 65px;
+    top: 50px;
     right: 20px;
     background: #ff5722;
     flex-direction: column;
