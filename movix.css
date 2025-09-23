@@ -128,16 +128,19 @@ h2 {
   .nav-links {
     display: none;
     position: absolute;
-    top: 60px;
+    top: 65px;
     right: 20px;
-    background: #222;
+    background: #ff5722;
     flex-direction: column;
     gap: 15px;
     padding: 20px;
     border-radius: 8px;
-    width: 200px;
+    width: 100px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
     transition: all 0.3s ease;
+  }
+  .nav-links a:hover {
+    color: #100401;
   }
 
   .nav-links.show {
@@ -147,6 +150,6 @@ h2 {
   .nav-links a {
     font-size: 16px;
     text-align: right;
-    color: white;
+    color: rgb(241, 237, 237);
   }
 }
