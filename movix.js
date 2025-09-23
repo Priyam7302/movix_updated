@@ -1,3 +1,6 @@
+const menuToggle = document.querySelector(".menu-toggle");
+const navLinks = document.querySelector(".nav-links");
+
 let data_trMv = document.querySelector("#data_trMv");
 let data_pop = document.querySelector("#data_pop");
 let data_topRate = document.querySelector("#data_topRate");
@@ -61,12 +64,11 @@ btnContainers.forEach((container) => {
   const buttons = container.querySelectorAll("button");
 
   buttons.forEach((btn) => {
-    
     btn.addEventListener("click", print);
 
     btn.addEventListener("click", () => {
-      buttons.forEach((b) => b.classList.remove("active")); 
-      btn.classList.add("active"); 
+      buttons.forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
     });
   });
 });
@@ -166,3 +168,7 @@ function printEverthing(y) {
     });
   }
 }
+
+menuToggle.addEventListener("click", () => {
+  navLinks.classList.toggle("show");
+});

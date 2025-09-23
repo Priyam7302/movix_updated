@@ -5,6 +5,7 @@
   background: #333;
   padding: 12px 40px;
   color: white;
+  position: relative;
 }
 
 .logo {
@@ -27,6 +28,15 @@
 
 .nav-links a:hover {
   color: #ffcc00;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 26px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
 }
 
 body {
@@ -89,10 +99,12 @@ h2 {
 .movie-carousel::-webkit-scrollbar {
   height: 8px;
 }
+
 .movie-carousel::-webkit-scrollbar-thumb {
   background: #555;
   border-radius: 4px;
 }
+
 .movie-carousel::-webkit-scrollbar-track {
   background: #222;
 }
@@ -106,4 +118,35 @@ h2 {
 
 .movie-carousel img:hover {
   transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    background: #222;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+    border-radius: 8px;
+    width: 200px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+    transition: all 0.3s ease;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .nav-links a {
+    font-size: 16px;
+    text-align: right;
+    color: white;
+  }
 }
